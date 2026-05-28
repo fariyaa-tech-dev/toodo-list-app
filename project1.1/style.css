@@ -1,0 +1,474 @@
+*{
+margin:0;
+padding:0;
+box-sizing;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+min-height:100vh;
+background(135deg,#0f172a,#1e293b,#312e81);
+display;
+justify-content;
+align-items;
+padding:30px;
+overflow-x;
+}
+
+/* Animated Background */
+body::before{
+content:'';
+position;
+width:500px;
+height:500px;
+background:#7c3aed;
+border-radius:50%;
+top:-150px;
+left:-150px;
+filter(120px);
+opacity:0.5;
+}
+
+body::after{
+content:'';
+position;
+width:400px;
+height:400px;
+background:#06b6d4;
+border-radius:50%;
+bottom:-120px;
+right:-120px;
+filter(120px);
+opacity:0.5;
+}
+
+.container{
+width:100%;
+max-width:950px;
+position;
+z-index:2;
+}
+
+/* Glassmorphism Card */
+.login-box,
+.app-box{
+background(255,255,255,0.08);
+backdrop-filter(20px);
+border:1px solid rgba(255,255,255,0.15);
+border-radius:30px;
+padding:35px;
+box-shadow:0 8px 32px rgba(0,0,0,0.3);
+animation 1s ease;
+}
+
+/* LOGIN */
+.login-box{
+max-width:420px;
+margin;
+}
+
+.login-box h2{
+text-align;
+color;
+margin-bottom:25px;
+font-size:35px;
+font-weight:700;
+}
+
+.login-box p{
+text-align;
+color:#d1d5db;
+margin-bottom:25px;
+}
+
+input,
+textarea{
+width:100%;
+padding:16px;
+margin:12px 0;
+border;
+border-radius:16px;
+background(255,255,255,0.12);
+color;
+font-size:15px;
+outline;
+transition:0.3s;
+}
+
+input::placeholder,
+textarea::placeholder{
+color:#d1d5db;
+}
+
+input,
+textarea{
+background(255,255,255,0.18);
+transform(1.02);
+}
+
+/* Buttons */
+button{
+width:100%;
+padding:15px;
+border;
+border-radius:16px;
+background(135deg,#7c3aed,#06b6d4);
+color;
+font-size:16px;
+font-weight:600;
+cursor;
+transition:0.4s;
+}
+
+button{
+transform(-3px);
+box-shadow:0 10px 20px rgba(0,0,0,0.25);
+}
+
+/* Hide */
+.hidden{
+display;
+}
+
+/* HEADER */
+.top-bar{
+display;
+justify-content;
+align-items;
+margin-bottom:30px;
+}
+
+.top-bar h1{
+color;
+font-size:36px;
+font-weight:700;
+}
+
+.logout-btn{
+width;
+padding:12px 24px;
+background(135deg,#ef4444,#f97316);
+}
+
+/* TASK INPUT */
+.task-input{
+background(255,255,255,0.08);
+padding:25px;
+border-radius:25px;
+margin-bottom:30px;
+}
+
+.task-input h2{
+color;
+margin-bottom:15px;
+}
+
+/* TASK SECTIONS */
+.task-section{
+margin-top:30px;
+}
+
+.task-section h2{
+color;
+margin-bottom:20px;
+font-size:26px;
+}
+
+/* TASK CARD */
+.task-card{
+background(255,255,255,0.1);
+border:1px solid rgba(255,255,255,0.12);
+padding:25px;
+border-radius:24px;
+margin-bottom:20px;
+color;
+transition:0.4s;
+position;
+overflow;
+}
+
+.task-card{
+transform(-5px) scale(1.01);
+box-shadow:0 10px 25px rgba(0,0,0,0.25);
+}
+
+.task-card::before{
+content:'';
+position;
+width:200px;
+height:200px;
+background(255,255,255,0.05);
+border-radius:50%;
+top:-100px;
+right:-80px;
+}
+
+.task-card.completed{
+border-left:6px solid #22c55e;
+opacity:0.8;
+}
+
+.task-card h3{
+font-size:24px;
+margin-bottom:10px;
+}
+
+.task-card p{
+color:#d1d5db;
+line-height:1.6;
+}
+
+/* BUTTON GROUP */
+.task-buttons{
+margin-top:20px;
+display;
+gap:12px;
+flex-wrap;
+}
+
+.task-buttons button{
+flex:1;
+min-width:120px;
+font-size:14px;
+padding:12px;
+}
+
+/* COLORS */
+.complete-btn{
+background(135deg,#22c55e,#16a34a);
+}
+
+.edit-btn{
+background(135deg,#f59e0b,#f97316);
+}
+
+.delete-btn{
+background(135deg,#ef4444,#dc2626);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar{
+width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+background:#7c3aed;
+border-radius:10px;
+}
+
+/* ANIMATION */
+@keyframes fadeIn{
+from{
+opacity:0;
+transform(20px);
+}
+to{
+opacity:1;
+transform(0);
+}
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+.top-bar{
+    flex-direction:column;
+    gap:20px;
+    text-align:center;
+}
+
+.top-bar h1{
+    font-size:30px;
+}
+
+.task-buttons{
+    flex-direction:column;
+}
+
+.task-buttons button{
+    width:100%;
+}
+
+}
+/* =========================
+COLORFUL PREMIUM UI UPDATE
+Add this BELOW your style.css
+========================= */
+
+/* Gradient Heading */
+.top-bar h1{
+background:linear-gradient(135deg,#ff6b6b,#ffd93d,#6bcBef,#a66cff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+animation:shine 5s linear infinite;
+}
+
+/* Login Title */
+.login-box h2{
+background:linear-gradient(135deg,#ff9a9e,#fad0c4,#fbc2eb,#a18cd1);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+/* Colorful Input Glow */
+input:focus,
+textarea:focus{
+box-shadow:
+0 0 10px #7c3aed,
+0 0 20px #06b6d4;
+}
+
+/* Add Task Button Rainbow */
+.task-input button{
+background:linear-gradient(
+135deg,
+#ff6b6b,
+#feca57,
+#48dbfb,
+#1dd1a1,
+#5f27cd
+);
+
+```
+background-size:300% 300%;
+animation:gradientMove 5s ease infinite;
+```
+
+}
+
+/* Pending Task Cards */
+#pendingTasks .task-card{
+background:linear-gradient(
+135deg,
+rgba(255,107,107,0.15),
+rgba(255,159,67,0.15)
+);
+
+```
+border:1px solid rgba(255,255,255,0.1);
+```
+
+}
+
+/* Completed Task Cards */
+#completedTasks .task-card{
+background:linear-gradient(
+135deg,
+rgba(29,209,161,0.18),
+rgba(72,219,251,0.18)
+);
+}
+
+/* Complete Button */
+.complete-btn{
+background:linear-gradient(135deg,#00c853,#64dd17);
+}
+
+/* Edit Button */
+.edit-btn{
+background:linear-gradient(135deg,#ff9800,#ff5722);
+}
+
+/* Delete Button */
+.delete-btn{
+background:linear-gradient(135deg,#ff1744,#d50000);
+}
+
+/* Logout Button */
+.logout-btn{
+background:linear-gradient(135deg,#ff4b2b,#ff416c);
+}
+
+/* Fancy Hover Effect */
+.task-card:hover{
+box-shadow:
+0 0 20px rgba(255,255,255,0.1),
+0 0 30px rgba(124,58,237,0.3),
+0 0 40px rgba(6,182,212,0.2);
+}
+
+/* Floating Animation */
+.task-card{
+animation:floatCard 4s ease-in-out infinite;
+}
+
+/* Section Headings */
+.task-section h2{
+color:white;
+position:relative;
+display:inline-block;
+}
+
+.task-section h2::after{
+content:'';
+width:60%;
+height:4px;
+background:linear-gradient(90deg,#ff6b6b,#6bcBef);
+position:absolute;
+left:0;
+bottom:-8px;
+border-radius:10px;
+}
+
+/* Animated Background */
+body{
+background:linear-gradient(
+-45deg,
+#0f172a,
+#312e81,
+#7c3aed,
+#06b6d4
+);
+
+```
+background-size:400% 400%;
+animation:bgMove 10s ease infinite;
+```
+
+}
+
+/* Animations */
+@keyframes gradientMove{
+0%{
+background-position:0% 50%;
+}
+50%{
+background-position:100% 50%;
+}
+100%{
+background-position:0% 50%;
+}
+}
+
+@keyframes bgMove{
+0%{
+background-position:0% 50%;
+}
+50%{
+background-position:100% 50%;
+}
+100%{
+background-position:0% 50%;
+}
+}
+
+@keyframes shine{
+0%{
+filter:hue-rotate(0deg);
+}
+100%{
+filter:hue-rotate(360deg);
+}
+}
+
+@keyframes floatCard{
+0%{
+transform:translateY(0px);
+}
+50%{
+transform:translateY(-4px);
+}
+100%{
+transform:translateY(0px);
+}
+}
